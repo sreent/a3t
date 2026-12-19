@@ -1,6 +1,6 @@
 {
   "repository": "sreent/tenet",
-  "commit": "f7ec2af16aaada4471593a5b71325a37ed398d6c",
+  "commit": "e2bd9e5d3d3de34c757a3f8bdd36a9119d838518",
   "files": [
     "css/tokens.css",
     "css/components.css",
@@ -40,7 +40,9 @@
     "icons/find.svg",
     "icons/grade.svg",
     "icons/guard.svg",
+    "icons/home.svg",
     "icons/list.svg",
+    "icons/lock.svg",
     "icons/map.svg",
     "icons/message.svg",
     "icons/model.svg",
@@ -49,6 +51,7 @@
     "icons/people.svg",
     "icons/photos.svg",
     "icons/plug.svg",
+    "icons/plus.svg",
     "icons/report.svg",
     "icons/run.svg",
     "icons/send.svg",
