@@ -172,7 +172,7 @@ const STATUS: Record<ProposalRow['status'], { text: string; tone: 'warn' | 'good
   expired: { text: 'Expired', tone: 'idle' },
 };
 
-/** The review page, drawn in Ocean (packages/design): one approval card, built from the stored proposal. */
+/** The review page, drawn in Tenet (packages/design): one approval card, built from the stored proposal. */
 function page(input: {
   proposal: ProposalRow;
   card: CardData;
@@ -249,7 +249,7 @@ function page(input: {
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Review: ${escapeHtml(card.title)}</title>
-<link rel="stylesheet" href="/assets/ocean.css"><link rel="stylesheet" href="/assets/ambit.css">
+<link rel="stylesheet" href="/assets/tenet.css"><link rel="stylesheet" href="/assets/ambit.css">
 </head>
 <body class="ambit-page"><main class="ambit-review">
 <p><span class="badge ${status.tone}">${escapeHtml(status.text)}</span></p>

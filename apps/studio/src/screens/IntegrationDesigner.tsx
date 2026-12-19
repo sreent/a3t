@@ -7,7 +7,7 @@ import { toName } from '../model/edit.js';
 import type { Definition, IntegrationStatus } from '../types.js';
 
 /*
- * The systems an app talks to (design §6.13), as Ocean's Webhooks draws addresses: each a card,
+ * The systems an app talks to (design §6.13), as Tenet's Webhooks draws addresses: each a card,
  * its address in mono, what it does under it, and how it stands as a badge. A builder designs
  * connections and webhooks in the draft. Whoever manages connections keeps their secrets, for each
  * environment, once they are saved: nothing shows a secret again, and a flow never sees one.

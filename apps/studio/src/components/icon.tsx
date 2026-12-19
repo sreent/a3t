@@ -2,7 +2,7 @@ import { ICONS, type IconName } from '@platform/design/icons';
 
 export type { IconName };
 
-/** One of Ocean's icons, drawn inline in currentColor, as Ocean's pages draw them. */
+/** One of Tenet's icons, drawn inline in currentColor, as Tenet's pages draw them. */
 export function Icon({ name, className }: { name: IconName; className?: string }) {
   return (
     <svg
@@ -14,7 +14,7 @@ export function Icon({ name, className }: { name: IconName; className?: string }
       strokeWidth={1.8}
       strokeLinecap="round"
       strokeLinejoin="round"
-      // biome-ignore lint/security/noDangerouslySetInnerHtml: Ocean's icons are fixed markup in the bundle, never text from people
+      // biome-ignore lint/security/noDangerouslySetInnerHtml: Tenet's icons are fixed markup in the bundle, never text from people
       dangerouslySetInnerHTML={{ __html: ICONS[name] }}
     />
   );

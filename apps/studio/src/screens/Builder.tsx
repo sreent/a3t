@@ -23,7 +23,7 @@ import { TestsDesigner } from './TestsDesigner.js';
 type Part = { readonly tab: BuildTab; readonly label: string };
 
 /**
- * The workbench's views (design §6.11): an app's parts, as Ocean's workbench names them, each with
+ * The workbench's views (design §6.11): an app's parts, as Tenet's workbench names them, each with
  * what it holds. A view opens on its first part.
  */
 const VIEWS: ReadonlyArray<{ readonly label: string; readonly parts: readonly Part[] }> = [
@@ -258,7 +258,7 @@ export function Builder({ appId, tab, item }: { appId: string; tab: BuildTab; it
           </Link>
         ) : null}
         <span className="wb-break" />
-        {/* The workbench's views, as Ocean's modes; at the end of the row, what concerns the whole app. */}
+        {/* The workbench's views, as Tenet's modes; at the end of the row, what concerns the whole app. */}
         <nav aria-label="The app" className="inline-flex overflow-hidden rounded-md border border-line-strong bg-surface">
           {VIEWS.map((each, index) => (
             <Link
@@ -293,7 +293,7 @@ export function Builder({ appId, tab, item }: { appId: string; tab: BuildTab; it
         </nav>
       </header>
       {/* The work scrolls on its own, under the toolbar; with the chat, the chat is a pane beside it. On a
-          phone the page scrolls, as Ocean's workbench does there, so the bar of unsaved changes stays in view. */}
+          phone the page scrolls, as Tenet's workbench does there, so the bar of unsaved changes stays in view. */}
       <div className={cx('wb-body grid-cols-[minmax(0,1fr)]', chatting && 'xl:grid-cols-[minmax(0,1fr)_24rem]')}>
         <div className="min-h-0 min-[761px]:overflow-auto">
           <div className="mx-auto grid w-full max-w-[110rem] min-w-0 gap-5 px-4 py-5 sm:px-6">

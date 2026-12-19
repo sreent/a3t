@@ -7,7 +7,7 @@ import { href, Link } from '../router.js';
 import type { Notice } from '../types.js';
 
 /*
- * The person's notices (design §6.12), as Ocean's Inbox draws an inbox: by record, the newest news
+ * The person's notices (design §6.12), as Tenet's Inbox draws an inbox: by record, the newest news
  * first, each record a framed group with its own Mark read, and what reached the person under it in
  * the history's grammar. Unread has a dot and heavier words. Marking read marks what was shown, and
  * no more: a notice that arrives after the page was drawn stays unread.

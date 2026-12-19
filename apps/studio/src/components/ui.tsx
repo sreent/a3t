@@ -1,6 +1,6 @@
 import { type ButtonHTMLAttributes, type InputHTMLAttributes, type ReactNode, type SelectHTMLAttributes, useEffect, useId, useRef } from 'react';
 
-/** Small building blocks in Ocean (via the Tailwind theme in styles.css). */
+/** Small building blocks in Tenet (via the Tailwind theme in styles.css). */
 
 const cx = (...classes: Array<string | false | null | undefined>) => classes.filter(Boolean).join(' ');
 
@@ -87,10 +87,10 @@ export function Card({ className, children, 'aria-label': label }: { className?:
   );
 }
 
-/** Ocean's choice of views: a button for each view, the one shown pressed. */
+/** Tenet's choice of views: a button for each view, the one shown pressed. */
 export function Modes({ label, className, children }: { label: string; className?: string; children: ReactNode }) {
   return (
-    // biome-ignore lint/a11y/useSemanticElements: Ocean draws a choice of views as a group of buttons, without a fieldset's frame
+    // biome-ignore lint/a11y/useSemanticElements: Tenet draws a choice of views as a group of buttons, without a fieldset's frame
     <div className={cx('modes', className)} role="group" aria-label={label}>
       {children}
     </div>

@@ -27,7 +27,7 @@ function App() {
   }
   return (
     <div className="min-h-screen">
-      {/* The family's frame names the product by its name and its mark, as Ocean's Shell does: a3t, a3. */}
+      {/* The family's frame names the product by its name and its mark, as Tenet's Shell does: a3t, a3. */}
       <header className="sticky top-0 z-10 block border-b border-line bg-surface/95 p-0 backdrop-blur">
         <div className="mx-auto flex h-14 max-w-7xl items-center gap-3 px-4">
           <Link to={{ name: 'home' }} className="brand p-0 no-underline" aria-label="a3t, your apps">

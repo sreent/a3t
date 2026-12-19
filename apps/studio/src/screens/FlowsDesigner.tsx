@@ -134,7 +134,7 @@ export function FlowsDesigner({ appId, definition, onChange, readOnly = false, d
   });
 
   return (
-    // As Ocean's FlowDesigner lays it out: the canvas is the whole middle, with which flow at its top
+    // As Tenet's FlowDesigner lays it out: the canvas is the whole middle, with which flow at its top
     // left, and the chosen step, or the flow's settings, on the right.
     <div className="grid gap-4 @min-[62rem]:grid-cols-[minmax(0,1fr)_24rem]">
       <Card className="relative min-w-0 self-start overflow-hidden p-0">
@@ -322,4 +322,4 @@ function insideLoop(flow: AppFlow, list: string): boolean {
   });
 }
 
-// ---- The canvas: a3t's flows as Ocean's LogicNode draws them (sreent/ocean, components/LogicNode)
+// ---- The canvas: a3t's flows as Tenet's LogicNode draws them (sreent/tenet, components/LogicNode)

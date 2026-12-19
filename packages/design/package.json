@@ -2,7 +2,7 @@
   "name": "@platform/design",
   "version": "0.1.0",
   "private": true,
-  "description": "Ambit's look: Ocean's tokens, pieces and fonts, taken from sreent/ocean at a commit (ocean.json), and the styles of Ambit's pages.",
+  "description": "Ambit's look: Tenet's tokens, pieces and fonts, taken from sreent/tenet at a commit (tenet.json), and the styles of Ambit's pages.",
   "type": "module",
   "exports": {
     ".": {
@@ -15,17 +15,17 @@
       "types": "./dist/icons.d.ts",
       "default": "./dist/icons.js"
     },
-    "./ocean.css": "./ocean.css",
+    "./tenet.css": "./tenet.css",
     "./ambit.css": "./ambit.css",
-    "./ocean-pieces.css": "./ocean-pieces.css"
+    "./tenet-pieces.css": "./tenet-pieces.css"
   },
   "files": [
     "dist",
-    "ocean.css",
+    "tenet.css",
     "ambit.css",
     "fonts",
-    "ocean-pieces.css",
-    "ocean.json"
+    "tenet-pieces.css",
+    "tenet.json"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.build.json",

@@ -6,7 +6,7 @@ import { Link, type Route } from '../router.js';
 import type { Me } from '../types.js';
 
 /**
- * Where people build, as Ocean's workbench: the whole window, with a3t's pages shrunk to the rail
+ * Where people build, as Tenet's workbench: the whole window, with a3t's pages shrunk to the rail
  * on the left and the work beside it. On a phone, the rail is a row of icons above the work.
  */
 export function Workbench({ me, children }: { me: Me; children: ReactNode }) {

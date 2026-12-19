@@ -17,7 +17,7 @@ function iconOf(step: FlowStep): IconName {
 }
 
 /**
- * A flow as its list (Ocean's FlowList): what starts it, then each step in order, with the steps a
+ * A flow as its list (Tenet's FlowList): what starts it, then each step in order, with the steps a
  * step holds under it by the name of their way. For the keyboard, and for a narrow screen.
  */
 export function FlowListing(props: {

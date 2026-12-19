@@ -6,7 +6,7 @@ import { lineOwner } from '../model/edit.js';
 import type { Definition } from '../types.js';
 
 /**
- * The data model on a canvas, as Ocean's ModelDesigner draws it: each entity a box of its fields,
+ * The data model on a canvas, as Tenet's ModelDesigner draws it: each entity a box of its fields,
  * with an arrow for each reference and each field of lines. Choosing an entity or a field opens it
  * beside the canvas, as in the list.
  */
