@@ -1,15 +1,15 @@
-/* Ocean's pieces sit in a layer of their own, after Tailwind's reset and before its utilities: a
-   bare element takes Ocean's look, and a utility on it still wins. */
-@layer theme, base, xyflow, ocean, components, utilities;
+/* Tenet's pieces sit in a layer of their own, after Tailwind's reset and before its utilities: a
+   bare element takes Tenet's look, and a utility on it still wins. */
+@layer theme, base, xyflow, tenet, components, utilities;
 @import "tailwindcss";
-@import "@platform/design/ocean.css";
-/* React Flow's own look sits under Ocean's, so Ocean draws the canvas (its handles stay hidden). */
+@import "@platform/design/tenet.css";
+/* React Flow's own look sits under Tenet's, so Tenet draws the canvas (its handles stay hidden). */
 @import "@xyflow/react/dist/style.css" layer(xyflow);
-@import "@platform/design/ocean-pieces.css" layer(ocean);
+@import "@platform/design/tenet-pieces.css" layer(tenet);
 
 /*
- * Tailwind, drawn in Ocean. Each colour is one of Ocean's meanings, so `bg-surface` or
- * `text-muted` follow light and dark like every other Ambit page. Ocean's type, radii and font
+ * Tailwind, drawn in Tenet. Each colour is one of Tenet's meanings, so `bg-surface` or
+ * `text-muted` follow light and dark like every other Ambit page. Tenet's type, radii and font
  * sizes already use the names Tailwind reads (--font-sans, --radius-md, --text-sm, ...).
  */
 @theme inline {
@@ -47,7 +47,7 @@
   --color-series: var(--chart-series);
 }
 
-/* The one series colour of dashboard charts: Ocean 500, which clears the lightness band and 3:1
+/* The one series colour of dashboard charts: ocean 500, which clears the lightness band and 3:1
    contrast on the card surface in light and in dark (checked with the data-viz palette checks). */
 :root { --chart-series: var(--ocean-500); }
 
@@ -57,7 +57,7 @@ body { margin: 0; background: var(--page); color: var(--text); font: var(--text-
 code, .mono { font-family: var(--font-mono); }
 dialog::backdrop { background: rgb(10 23 36 / 0.45); }
 
-/* React Flow, drawn in Ocean, for the process designer: its colours follow light and dark. */
+/* React Flow, drawn in Tenet, for the process designer: its colours follow light and dark. */
 .react-flow {
   --xy-background-color: var(--sunken);
   --xy-background-pattern-color: var(--line);

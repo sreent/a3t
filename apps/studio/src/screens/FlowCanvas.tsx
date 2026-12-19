@@ -18,7 +18,7 @@ import { Button, cx, Modes } from '../components/ui.js';
 import { type CanvasEdge, type CanvasNode, canMoveTo, layoutFlow, liveWords, type StepType } from '../model/flows.js';
 import type { Definition, FlowLive } from '../types.js';
 
-/* A flow on its canvas (design §6.11): its steps left to right, where the layout places them, in Ocean's grammar. A
+/* A flow on its canvas (design §6.11): its steps left to right, where the layout places them, in Tenet's grammar. A
    step moves when someone drags it onto an arrow. */
 
 export type Place = { list: string; index: number };
@@ -45,7 +45,7 @@ type FlowNode = Node<NodeData>;
 
 type WireData = { edge: CanvasEdge; readOnly: boolean; onInsert: (place: Place) => void; drop?: boolean };
 
-/** Each kind of step's icon: Ocean's, in the colour of what the step does. */
+/** Each kind of step's icon: Tenet's, in the colour of what the step does. */
 export const STEP_ICONS: Readonly<Partial<Record<StepType, IconName>>> = {
   set: 'settings',
   find: 'find',
@@ -176,7 +176,7 @@ function WaitNode({ data }: NodeProps<FlowNode>) {
   );
 }
 
-/** In a step's corner, as Ocean's LogicNode draws it: how many problems the checks find in it, each said when pointed at. */
+/** In a step's corner, as Tenet's LogicNode draws it: how many problems the checks find in it, each said when pointed at. */
 function ProblemCount({ problems }: { problems: readonly string[] | undefined }) {
   if (!problems?.length) return null;
   const words = problems.length === 1 ? '1 problem' : `${problems.length} problems`;
@@ -287,7 +287,7 @@ function WireEdge({ data }: EdgeProps<Edge<WireData>>) {
     : null;
   return (
     <>
-      {/* A deadline hangs below its task by a dashed line, as Ocean's logic edges draw one. */}
+      {/* A deadline hangs below its task by a dashed line, as Tenet's logic edges draw one. */}
       <BaseEdge path={edge.d} {...(edge.dashed ? { style: { strokeDasharray: '4 4' } } : {})} />
       {triangle ? <path d={triangle} style={{ fill: 'var(--faint)' }} /> : null}
       <EdgeLabelRenderer>

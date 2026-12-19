@@ -6,7 +6,7 @@
     "useIgnoreFile": true
   },
   "files": {
-    // Ocean's icons come as scripts/sync-ocean.mjs writes them.
+    // Tenet's icons come as scripts/sync-tenet.mjs writes them.
     "includes": ["**/*.ts", "**/*.tsx", "**/*.js", "**/*.mjs", "!packages/design/src/icons.ts"]
   },
   "formatter": {

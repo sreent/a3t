@@ -678,7 +678,7 @@ export function typeText(definition: Definition, type: FlowType | undefined): st
 }
 
 /*
- * The canvas (design §6.11), as Ocean's LogicNode draws a3t's flows and Mendix lays out a microflow:
+ * The canvas (design §6.11), as Tenet's LogicNode draws a3t's flows and Mendix lays out a microflow:
  * left to right, a box for each step, a diamond for each decision, a frame round a loop and round
  * the steps an error handler guards, rings where a flow starts and ends. The layout is the
  * studio's own, so nobody drags a step into place, and a long flow wraps into rows, as text does.
@@ -735,7 +735,7 @@ export interface CanvasEdge {
   readonly save?: { readonly x: number; readonly y: number };
 }
 
-// Sizes at Ocean's root size (15px): a step 11rem by about 5rem, a decision 3.4rem, a ring 2.4rem, a wait 2rem.
+// Sizes at Tenet's root size (15px): a step 11rem by about 5rem, a decision 3.4rem, a ring 2.4rem, a wait 2rem.
 const BOX_W = 165;
 const BOX_H = 76;
 const RING = 36;
@@ -1128,7 +1128,7 @@ function stepPiece(c: Ctx, step: FlowStep, path: string): Piece {
     let width = waysWidth;
     // What hangs below the task, from its foot on the left, dashed, in the order it comes: each
     // reminder, whose way ends by itself while the task waits on; then the deadline, whose way goes on.
-    // It hangs near the box's left edge, as Ocean draws it, clear of who acts at the box's foot.
+    // It hangs near the box's left edge, as Tenet draws it, clear of who acts at the box's foot.
     const hangX = 33;
     let hang: Anchor = { id: path, at: [hangX, BOX_H / 2], side: 'bottom' };
     const hanging = [

@@ -493,7 +493,7 @@ describe('agents propose, people approve', () => {
     expect(anonymous.headers.location).toBe(`/auth/login?returnTo=${encodeURIComponent(`/review/${proposalId}`)}`);
 
     const review = await inject({ method: 'GET', url: `/review/${proposalId}`, ...as(bob) }, 200);
-    expect(review.body).toContain('<link rel="stylesheet" href="/assets/ocean.css">');
+    expect(review.body).toContain('<link rel="stylesheet" href="/assets/tenet.css">');
     expect(review.body).toContain('Prepared by an agent, acting for you');
     expect(review.body).toContain('Singapore trip: SGD 302.40');
     expect(review.body).toContain('Line 1: Hotel is above the SGD 250 nightly cap');
@@ -764,15 +764,15 @@ describe('building with an AI client', () => {
 });
 
 describe('the look', () => {
-  it('serves Ocean and its fonts from Ambit itself, and nothing else', async () => {
-    const css = await inject({ method: 'GET', url: '/assets/ocean.css', ...as(bob) }, 200);
+  it('serves Tenet and its fonts from Ambit itself, and nothing else', async () => {
+    const css = await inject({ method: 'GET', url: '/assets/tenet.css', ...as(bob) }, 200);
     expect(css.headers['content-type']).toMatch(/^text\/css/);
     expect(css.body).toContain('--accent: var(--ocean-600);');
     const font = await inject({ method: 'GET', url: '/assets/fonts/plex-sans-400.woff2', ...as(bob) }, 200);
     expect(font.headers['content-type']).toBe('font/woff2');
     await inject({ method: 'GET', url: '/assets/..%2Fpackage.json', ...as(bob) }, 400);
     await inject({ method: 'GET', url: '/assets/fonts/OFL-plex-sans.txt', ...as(bob) }, 400);
-    await inject({ method: 'GET', url: '/assets/ocean.css' }, 401);
+    await inject({ method: 'GET', url: '/assets/tenet.css' }, 401);
   });
 });
 

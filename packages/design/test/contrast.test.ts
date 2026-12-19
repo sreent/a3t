@@ -8,17 +8,17 @@ import { DESIGN_DIR, FONTS } from '../src/index.js';
  * sits on at WCAG AA (4.5 to 1), and focus rings and agents' marks at 3 to 1, in light and dark.
  */
 
-const OCEAN = readFileSync(join(DESIGN_DIR, 'ocean.css'), 'utf8');
+const TENET = readFileSync(join(DESIGN_DIR, 'tenet.css'), 'utf8');
 const AMBIT = readFileSync(join(DESIGN_DIR, 'ambit.css'), 'utf8');
 const DARK = '@media (prefers-color-scheme: dark)';
 
 const tokens = (text: string) => Object.fromEntries([...text.matchAll(/--([\w-]+):\s*([^;]+);/g)].map((m) => [m[1]!, m[2]!.trim()]));
 
 function themes(): Record<'light' | 'dark', Record<string, string>> {
-  const primitives = tokens(OCEAN.slice(OCEAN.indexOf('/* Primitives'), OCEAN.indexOf('/* Meanings')));
-  const light = { ...primitives, ...tokens(OCEAN.slice(OCEAN.indexOf('/* Meanings'), OCEAN.indexOf(DARK))) };
-  const dark = OCEAN.indexOf(DARK);
-  return { light, dark: { ...light, ...tokens(OCEAN.slice(dark, OCEAN.indexOf('\n}\n', dark))) } };
+  const primitives = tokens(TENET.slice(TENET.indexOf('/* Primitives'), TENET.indexOf('/* Meanings')));
+  const light = { ...primitives, ...tokens(TENET.slice(TENET.indexOf('/* Meanings'), TENET.indexOf(DARK))) };
+  const dark = TENET.indexOf(DARK);
+  return { light, dark: { ...light, ...tokens(TENET.slice(dark, TENET.indexOf('\n}\n', dark))) } };
 }
 
 function colour(theme: Record<string, string>, name: string): string {
@@ -57,7 +57,7 @@ const MARKS: Array<[string, string]> = [
   ['agent-tone', 'surface'],
 ];
 
-describe('Ocean, as Ambit uses it', () => {
+describe('Tenet, as Ambit uses it', () => {
   it('keeps every colour that carries text readable, in light and dark', () => {
     const short: string[] = [];
     for (const [name, theme] of Object.entries(themes())) {
@@ -74,15 +74,15 @@ describe('Ocean, as Ambit uses it', () => {
     expect(short).toEqual([]);
   });
 
-  it('names only Ocean meanings in its own styles, so a brand changes ocean.css alone', () => {
+  it('names only Tenet meanings in its own styles, so a brand changes tenet.css alone', () => {
     expect(AMBIT.match(/#[0-9a-fA-F]{3,8}\b/g)).toBeNull();
-    const meanings = new Set(Object.keys(tokens(OCEAN)));
+    const meanings = new Set(Object.keys(tokens(TENET)));
     const used = [...AMBIT.matchAll(/var\(--([\w-]+)\)/g)].map((m) => m[1]!);
     expect(used.filter((name) => !meanings.has(name))).toEqual([]);
   });
 
   it('bundles the fonts it declares, with their licences', () => {
-    const declared = [...OCEAN.matchAll(/url\(fonts\/([\w.-]+)\)/g)].map((m) => m[1]);
+    const declared = [...TENET.matchAll(/url\(fonts\/([\w.-]+)\)/g)].map((m) => m[1]);
     expect(declared.sort()).toEqual([...FONTS].sort());
     for (const file of [...FONTS, 'OFL-plex-sans.txt', 'OFL-plex-sans-thai.txt', 'OFL-plex-mono.txt'])
       expect(() => readFileSync(join(DESIGN_DIR, 'fonts', file))).not.toThrow();

@@ -1,8 +1,8 @@
-/* Ambit's pages, drawn in Ocean (ocean.css). Every colour is one of Ocean's meanings, and every
+/* Ambit's pages, drawn in Tenet (tenet.css). Every colour is one of Tenet's meanings, and every
    rule is scoped to a class, so these sit beside Tailwind's preflight in the studio.
 
-   Ocean's grammar, as Ambit uses it:
-   - a change an agent prepared is drawn with Ocean's `--changes` stripe;
+   Tenet's grammar, as Ambit uses it:
+   - a change an agent prepared is drawn with Tenet's `--changes` stripe;
    - agents are drawn in `--agent-tone`, and people never are;
    - a value read from a document is `--outside`: it came from outside the conversation;
    - rule warnings are `--warn` (waiting on someone), errors `--bad`, and a clean check `--good`. */

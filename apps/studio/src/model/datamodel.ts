@@ -1,7 +1,7 @@
 import { type Definition, type Field, isWorkedOut } from '../types.js';
 
 /*
- * The data model as a canvas (design §6.11), as Ocean's ModelDesigner draws it and Mendix draws a
+ * The data model as a canvas (design §6.11), as Tenet's ModelDesigner draws it and Mendix draws a
  * domain model: each entity a box of its fields, and an arrow for each reference and each field
  * of lines, from the field's row to the entity it names. The layout is the studio's own: an entity
  * goes to the right of the entities that refer to it or hold it as lines.
@@ -24,7 +24,7 @@ export interface ModelArrow {
   readonly label: { readonly text: string; readonly x: number; readonly y: number };
 }
 
-// Ocean's sizes at its root size (15px): an entity 15rem wide, a head, and a row for each field.
+// Tenet's sizes at its root size (15px): an entity 15rem wide, a head, and a row for each field.
 export const BOX_W = 225;
 export const HEAD_H = 44;
 export const ROW_H = 27;

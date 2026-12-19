@@ -1,5 +1,5 @@
-// Ocean's icons, from sreent/ocean at f7ec2af16aaada4471593a5b71325a37ed398d6c, taken by scripts/sync-ocean.mjs: the markup inside
-// each icon's <svg>, which draws in currentColor on a 24-unit square. Change them in Ocean.
+// Tenet's icons, from sreent/tenet at f7ec2af16aaada4471593a5b71325a37ed398d6c, taken by scripts/sync-tenet.mjs: the markup inside
+// each icon's <svg>, which draws in currentColor on a 24-unit square. Change them in Tenet.
 export const ICONS = {
   "admin": "<path d=\"M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z\"/><path d=\"M3 20a6 6 0 0 1 12 0\"/><path d=\"M16.5 4.3a3.5 3.5 0 0 1 0 6.4\"/><path d=\"M18.5 14.5a6 6 0 0 1 2.5 5.5\"/>",
   "agent": "<path d=\"M7 8.5h10a2.5 2.5 0 0 1 2.5 2.5v6A2.5 2.5 0 0 1 17 19.5H7A2.5 2.5 0 0 1 4.5 17v-6A2.5 2.5 0 0 1 7 8.5z\"/><path d=\"M12 4.5v4\"/><path d=\"M9.5 13.5h.01\"/><path d=\"M14.5 13.5h.01\"/><path d=\"M9.5 16.5h5\"/>",
