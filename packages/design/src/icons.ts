@@ -1,4 +1,4 @@
-// Tenet's icons, from sreent/tenet at f7ec2af16aaada4471593a5b71325a37ed398d6c, taken by scripts/sync-tenet.mjs: the markup inside
+// Tenet's icons, from sreent/tenet at e2bd9e5d3d3de34c757a3f8bdd36a9119d838518, taken by scripts/sync-tenet.mjs: the markup inside
 // each icon's <svg>, which draws in currentColor on a 24-unit square. Change them in Tenet.
 export const ICONS = {
   "admin": "<path d=\"M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z\"/><path d=\"M3 20a6 6 0 0 1 12 0\"/><path d=\"M16.5 4.3a3.5 3.5 0 0 1 0 6.4\"/><path d=\"M18.5 14.5a6 6 0 0 1 2.5 5.5\"/>",
@@ -18,7 +18,9 @@ export const ICONS = {
   "find": "<path d=\"M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13z\"/><path d=\"M15.4 15.4L20 20\"/>",
   "grade": "<path d=\"M12 3.8l2.5 5.1 5.6.8-4 4 .9 5.6-5-2.7-5 2.7.9-5.6-4-4 5.6-.8z\"/>",
   "guard": "<path d=\"M12 3l7.5 3v6c0 4.5-3.2 7.8-7.5 9-4.3-1.2-7.5-4.5-7.5-9V6z\"/><path d=\"M12 8v4.5\"/><path d=\"M12 15.6h.01\"/>",
+  "home": "<path d=\"M4 10.5 12 4l8 6.5\"/><path d=\"M6 9v10.5h12V9\"/><path d=\"M10 19.5v-5h4v5\"/>",
   "list": "<path d=\"M9.5 6.5h10\"/><path d=\"M9.5 12h10\"/><path d=\"M9.5 17.5h10\"/><path d=\"M4.5 6.5h.5\"/><path d=\"M4.5 12h.5\"/><path d=\"M4.5 17.5h.5\"/>",
+  "lock": "<path d=\"M7 11h10a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1z\"/><path d=\"M8.5 11V8a3.5 3.5 0 0 1 7 0v3\"/>",
   "map": "<path d=\"M12 2.8a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4z\"/><path d=\"M6 16.8a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4z\"/><path d=\"M18 16.8a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4z\"/><path d=\"M12 7.2v4.3\"/><path d=\"M6 16.8v-5.3h12v5.3\"/>",
   "message": "<path d=\"M4 5.5h16v10.5H9l-5 4z\"/><path d=\"M8 9.5h8\"/><path d=\"M8 12.5h5\"/>",
   "model": "<path d=\"M7 7h10v10H7z\"/><path d=\"M10 10h4v4h-4z\"/><path d=\"M9.5 3.5V7\"/><path d=\"M14.5 3.5V7\"/><path d=\"M9.5 17v3.5\"/><path d=\"M14.5 17v3.5\"/><path d=\"M3.5 9.5H7\"/><path d=\"M3.5 14.5H7\"/><path d=\"M17 9.5h3.5\"/><path d=\"M17 14.5h3.5\"/>",
@@ -27,6 +29,7 @@ export const ICONS = {
   "people": "<path d=\"M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z\"/><path d=\"M3 20a6 6 0 0 1 12 0\"/>",
   "photos": "<path d=\"M3.5 5h17v14h-17z\"/><path d=\"M3.5 16l5-5 4 4 2.5-2.5 5.5 5.5\"/><path d=\"M15.5 7.75a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5z\"/>",
   "plug": "<path d=\"M9 3.5v4\"/><path d=\"M15 3.5v4\"/><path d=\"M6.5 7.5h11v3a5.5 5.5 0 0 1-11 0z\"/><path d=\"M12 16v4.5\"/>",
+  "plus": "<path d=\"M12 5.5v13\"/><path d=\"M5.5 12h13\"/>",
   "report": "<path d=\"M6 3.5h9l3 3v14H6z\"/><path d=\"M9 12.5h6\"/><path d=\"M9 16h6\"/><path d=\"M9 9h3\"/>",
   "run": "<path d=\"M8 5.5l10 6.5-10 6.5z\"/>",
   "send": "<path d=\"M12 19.5v-15\"/><path d=\"M5.5 11L12 4.5l6.5 6.5\"/>",
